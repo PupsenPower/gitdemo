@@ -16,7 +16,8 @@ variable "public_subnet_cidrs" {
 
   variable "tags" {
     default = {}
-      Owner = "DenisAstahov232"
       Project = "Silva"
+      Owner = "Denis Astahov"
+      DepartmentNumber = "1337" 
     }  
 }
