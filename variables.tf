@@ -3,7 +3,7 @@ variable "vpc_cidr" {
 }
 
 variable "env" {
-  default = "DeveloperA"
+  default = "Development"
 }
 
 
@@ -14,3 +14,7 @@ variable "public_subnet_cidrs" {
   ]
 }
 
+  variable "tags" {
+    default = {}
+
+  }  
