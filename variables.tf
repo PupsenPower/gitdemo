@@ -16,5 +16,6 @@ variable "public_subnet_cidrs" {
 
   variable "tags" {
     default = {}
-
-  }  
+      Owner = "Denis Astahov"
+    }  
+}
